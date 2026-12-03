@@ -28,10 +28,11 @@ app.add_exception_handler(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-        "https://civic-sense-snowy.vercel.app"
-    ],
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "https://mycivicsense.vercel.app",
+    "https://civic-sense-snowy.vercel.app"
+],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
